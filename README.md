@@ -23,7 +23,7 @@
 
 I'm an **AI Researcher and Applied AI/ML Engineer (Full-Stack)** building practical, reliable AI systems with LLMs, RAG, agents and machine learning. I'm a researcher at the **National High Magnetic Field Laboratory (NHMFL)** and an Information Technology graduate of **Florida State University**.
 
-I like turning ideas from research papers into working systems, and I'm **open to full-time roles** in AI engineering, applied AI and AI research engineering.
+I read research papers, experiment with new approaches and turn ideas into working systems. What interests me most is **closing the gap between cutting-edge AI research and systems that are useful, reliable and deployable** in the real world.
 
 <br />
 
@@ -31,44 +31,22 @@ I like turning ideas from research papers into working systems, and I'm **open t
 
 I work on AI systems for **complex scientific and technical data**, making information easier to extract, structure, retrieve, validate and use.
 
-- **Metadata extraction** from scientific and technical data
-- **Data pipelines** that prepare scientific data for AI
-- **Provenance and data integrity**, so results can be traced and trusted
-
 <br />
 
 ## 🎯 What I work on
 
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <h3>📚 LLMs and RAG</h3>
-      <sub>Embeddings, vector search, retrieval pipelines, context construction and knowledge graphs</sub>
-    </td>
-    <td valign="top" width="33%">
-      <h3>🤖 Agentic AI</h3>
-      <sub>Tool-using agents, MCP, multi-step workflows and orchestration</sub>
-    </td>
-    <td valign="top" width="33%">
-      <h3>✅ Evaluation</h3>
-      <sub>How well AI systems reason, retrieve information and use tools, and how consistently</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>⚙️ MLOps</h3>
-      <sub>Reproducible, scalable AI workflows that are ready for production</sub>
-    </td>
-    <td valign="top">
-      <h3>🧩 Full-stack AI</h3>
-      <sub>From experiments and fine-tuning to back-end services, deployment and apps</sub>
-    </td>
-    <td valign="top">
-      <h3>⚽ Soccer analytics</h3>
-      <sub>Exploring machine learning and computer vision for player and team performance</sub>
-    </td>
-  </tr>
-</table>
+- 🧩 **End-to-end AI development:** experimentation, fine-tuning, retrieval, evaluation, back-end services, deployment and AI-powered applications
+- 📚 **LLM and RAG systems:** embeddings, vector search, retrieval pipelines, context construction, evaluation and knowledge graphs
+- 🤖 **Agentic AI:** tool-using agents, MCP, multi-step workflows, orchestration and automation
+- ✅ **AI evaluation and reliability:** improving how AI systems reason, retrieve information, use tools and perform consistently
+- ⚙️ **MLOps and AI infrastructure:** reproducible, scalable and production-ready AI workflows
+- 🔬 **Scientific AI:** metadata extraction, data pipelines, provenance, data integrity and AI-ready scientific data
+
+<br />
+
+## ⚽ Soccer analytics
+
+I'm developing a strong interest in **soccer data science and sports analytics**. I've started exploring how machine learning, computer vision and data-driven match analysis can help us understand player and team performance. **AI FPL Manager**, below, applies machine learning to Premier League data.
 
 <br />
 
@@ -151,7 +129,7 @@ education:   Information Technology · Florida State University
 building:    AI FPL Manager
 exploring:   world models · agentic architectures · advanced RAG
              LLM evaluation · LLMOps · computer vision
-interests:   soccer analytics · AI in sports · open source
+             soccer analytics
 open-to:     full-time AI Engineering · AI/ML Engineering
              Applied AI · AI Research Engineering
 ```
@@ -227,7 +205,9 @@ open-to:     full-time AI Engineering · AI/ML Engineering
 
 ## 🤝 Let's connect
 
-I'm open to **full-time roles** in AI Engineering, AI/ML Engineering, Applied AI and AI Research Engineering. I'm also happy to talk about agentic AI, RAG, LLM systems, AI infrastructure or AI in sports.
+I'm **open to full-time roles** in AI Engineering, AI/ML Engineering, Applied AI and AI Research Engineering.
+
+I'm always happy to talk about agentic AI, RAG architectures, LLM systems, AI infrastructure, LLMOps, soccer analytics or AI in sports.
 
 → **[LinkedIn](https://www.linkedin.com/in/suman-kumar-kalluru/)** &nbsp;·&nbsp; **[Email](mailto:kallurusuman99@gmail.com)**
 
