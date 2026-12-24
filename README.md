@@ -77,7 +77,16 @@ An **AI search assistant** that answers from live web results, with numbered cit
 - **Grounded answers:** Tavily finds the sources and Gemini writes from them
 - **Stack** &nbsp;·&nbsp; Python · FastAPI · Gemini · Tavily · SQLite · React · TypeScript · Tailwind CSS
 
-### `03` — File Analyzer CLI &nbsp;<sub><code>private · complete</code></sub>
+### `03` — [Tweetapp](https://github.com/sumankumar77/Tweetapp) &nbsp;<sub><code>public</code></sub>
+
+A **Twitter-style social app** with server-rendered pages and a REST API.
+
+- **Posts:** write, reply, like, retweet and delete
+- **Profiles:** follow people, and upload a profile picture and cover photo
+- **Accounts:** session login, with passwords hashed by bcrypt
+- **Stack** &nbsp;·&nbsp; Node.js · Express · MongoDB · Mongoose · Pug · Bootstrap
+
+### `04` — File Analyzer CLI &nbsp;<sub><code>private · complete</code></sub>
 
 A **command-line tool** that counts words and finds the top keywords in text and Markdown files, then writes a JSON report.
 
