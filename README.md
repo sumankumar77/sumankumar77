@@ -124,10 +124,11 @@ open-to:     collaborating on AI, data and full-stack projects
     <td valign="top" width="50%">
       <h3>🤖 AI / Machine learning</h3>
       <ul>
-        <li><b>LLMs</b> &middot; Claude API · Gemini API</li>
+        <li><b>LLMs</b> &middot; Claude API · Gemini API · AI agents</li>
         <li><b>ML</b> &middot; scikit-learn · NumPy</li>
         <li><b>Optimisation</b> &middot; PuLP · HiGHS</li>
-        <li><b>Search</b> &middot; Tavily · cited answers</li>
+        <li><b>RAG</b> &middot; web search with Tavily · cited answers</li>
+        <li><b>Evals</b> &middot; backtesting · baseline comparison · data-leak checks</li>
       </ul>
     </td>
     <td valign="top" width="50%">
