@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <a href="https://github.com/sumankumar77">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:2563EB,100:7C3AED&height=220&section=header&text=Suman%20Kumar%20Kalluru&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Full-Stack%20Developer%20%E2%80%A2%20Florida%20State%20University&descAlignY=58&descSize=18" alt="Suman Kumar Kalluru, AI and full-stack developer, Florida State University" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:2563EB,100:7C3AED&height=220&section=header&text=Suman%20Kumar%20Kalluru&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Full-Stack%20Developer%20%E2%80%A2%20Florida%20State%20University&descAlignY=58&descSize=18" alt="Suman Kumar Kalluru, AI Researcher and  Applied AI/ML Engineer(Full-Stack), Florida State University" width="100%" />
 </a>
 
 <!-- TYPING INTRO -->
