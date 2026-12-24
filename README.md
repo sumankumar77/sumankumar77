@@ -205,7 +205,7 @@ open-to:     AI/ML Engineering · Data Scientist ( Soccer ) · Soccer Analytics
 
 ## 🤝 Let's connect
 
-I'm **open to full-time roles** in AI Engineering, AI/ML Engineering, Applied AI and AI Research Engineering.
+I'm **open to full-time roles** in AI/ML Engineering, Applied AI, AI Research Engineering, Data Scientist ( Soccer ), Sports Analytics.
 
 I'm always happy to talk about agentic AI, RAG architectures, LLM systems, AI infrastructure, LLMOps, soccer analytics or AI in sports.
 
