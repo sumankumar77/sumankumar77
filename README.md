@@ -127,10 +127,10 @@ A **command-line tool** that counts words and finds the top keywords in text and
 research:    AI for scientific data · NHMFL
 education:   Information Technology · Florida State University
 building:    AI FPL Manager
-exploring:   world models · agentic architectures · advanced RAG
-             LLM evaluation · LLMOps · computer vision
-             soccer analytics
-open-to:     full-time AI Engineering · AI/ML Engineering
+exploring:   World Models ( Open & Frontier) · Agentic Architectures 
+              Computer Vision · Inference · Soccer Analytics 
+              LLM Evals · LLMOps 
+open-to:     AI/ML Engineering · Data Scientist ( Soccer ) · Soccer Analytics
              Applied AI · AI Research Engineering
 ```
 
