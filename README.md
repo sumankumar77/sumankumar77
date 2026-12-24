@@ -1,11 +1,11 @@
 <!-- HEADER -->
 <a href="https://github.com/sumankumar77">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:2563EB,100:7C3AED&height=220&section=header&text=Suman%20Kumar%20Kalluru&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Full-Stack%20Developer%20%E2%80%A2%20Florida%20State%20University&descAlignY=58&descSize=18" alt="Suman Kumar Kalluru, AI Researcher and  Applied AI/ML Engineer(Full-Stack), Florida State University" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:2563EB,100:7C3AED&height=220&section=header&text=Suman%20Kumar%20Kalluru&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Researcher%20and%20Applied%20AI%2FML%20Engineer%20(Full-Stack)&descAlignY=58&descSize=18" alt="Suman Kumar Kalluru, AI Researcher and Applied AI/ML Engineer (Full-Stack)" width="100%" />
 </a>
 
 <!-- TYPING INTRO -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=820&lines=AI+%26+Full-Stack+Developer;Building+AI+FPL+Manager+%E2%80%94+ML+%2B+optimisation;Built+Purplexity+%E2%80%94+AI+search+with+cited+sources;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+TypeScript" alt="AI and full-stack developer. Building AI FPL Manager. Built Purplexity." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=820&lines=AI+Researcher+and+Applied+AI%2FML+Engineer;Building+AI+FPL+Manager+%E2%80%94+ML+%2B+optimisation;Built+Purplexity+%E2%80%94+AI+search+with+cited+sources;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+TypeScript" alt="AI Researcher and Applied AI/ML Engineer. Building AI FPL Manager. Built Purplexity." />
 </div>
 
 <br />
@@ -21,7 +21,7 @@
 
 ## 👋 Hello
 
-I'm a **full-stack developer building AI applications**, and an Information Technology graduate of **Florida State University**. Right now I'm building **AI FPL Manager**, which combines machine learning, mathematical optimisation and an LLM to plan a Fantasy Premier League season. Before that I built **Purplexity**, an AI search assistant that cites its sources.
+I'm an **AI Researcher and Applied AI/ML Engineer (Full-Stack)**, and an Information Technology graduate of **Florida State University**. Right now I'm building **AI FPL Manager**, which combines machine learning, mathematical optimisation and an LLM to plan a Fantasy Premier League season. Before that I built **Purplexity**, an AI search assistant that cites its sources.
 
 <br />
 
