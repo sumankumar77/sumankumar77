@@ -5,7 +5,7 @@
 
 <!-- TYPING INTRO -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=820&lines=AI+Researcher+and+Applied+AI%2FML+Engineer;Building+AI+FPL+Manager+%E2%80%94+ML+%2B+optimisation;Built+Purplexity+%E2%80%94+AI+search+with+cited+sources;Python+%C2%B7+TypeScript+%C2%B7+LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+%C2%B7+ML+%C2%B7+Evals" alt="AI Researcher and Applied AI/ML Engineer. Building AI FPL Manager. Built Purplexity." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=820&lines=AI+Researcher+and+Applied+AI%2FML+Engineer;Building+AI+FPL+Manager+%E2%80%94+ML+%2B+optimisation;Researching+AI+for+scientific+data+%40+NHMFL;Built+Purplexity+%E2%80%94+AI+search+with+cited+sources;Python+%C2%B7+TypeScript+%C2%B7+LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+%C2%B7+ML+%C2%B7+Evals" alt="AI Researcher and Applied AI/ML Engineer. Building AI FPL Manager. Researching AI for scientific data at NHMFL. Built Purplexity." />
 </div>
 
 <br />
@@ -21,7 +21,54 @@
 
 ## 👋 Hello
 
-I'm an **AI Researcher and Applied AI/ML Engineer (Full-Stack)**, and an Information Technology graduate of **Florida State University**. Right now I'm building **AI FPL Manager**, which combines machine learning, mathematical optimisation and an LLM to plan a Fantasy Premier League season. Before that I built **Purplexity**, an AI search assistant that cites its sources.
+I'm an **AI Researcher and Applied AI/ML Engineer (Full-Stack)** building practical, reliable AI systems with LLMs, RAG, agents and machine learning. I'm a researcher at the **National High Magnetic Field Laboratory (NHMFL)** and an Information Technology graduate of **Florida State University**.
+
+I like turning ideas from research papers into working systems, and I'm **open to full-time roles** in AI engineering, applied AI and AI research engineering.
+
+<br />
+
+## 🔬 Research at NHMFL
+
+I work on AI systems for **complex scientific and technical data**, making information easier to extract, structure, retrieve, validate and use.
+
+- **Metadata extraction** from scientific and technical data
+- **Data pipelines** that prepare scientific data for AI
+- **Provenance and data integrity**, so results can be traced and trusted
+
+<br />
+
+## 🎯 What I work on
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <h3>📚 LLMs and RAG</h3>
+      <sub>Embeddings, vector search, retrieval pipelines, context construction and knowledge graphs</sub>
+    </td>
+    <td valign="top" width="33%">
+      <h3>🤖 Agentic AI</h3>
+      <sub>Tool-using agents, MCP, multi-step workflows and orchestration</sub>
+    </td>
+    <td valign="top" width="33%">
+      <h3>✅ Evaluation</h3>
+      <sub>How well AI systems reason, retrieve information and use tools, and how consistently</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>⚙️ MLOps</h3>
+      <sub>Reproducible, scalable AI workflows that are ready for production</sub>
+    </td>
+    <td valign="top">
+      <h3>🧩 Full-stack AI</h3>
+      <sub>From experiments and fine-tuning to back-end services, deployment and apps</sub>
+    </td>
+    <td valign="top">
+      <h3>⚽ Soccer analytics</h3>
+      <sub>Exploring machine learning and computer vision for player and team performance</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -99,12 +146,14 @@ A **command-line tool** that counts words and finds the top keywords in text and
 ## 📍 Now
 
 ```yaml
+research:    AI for scientific data · NHMFL
 education:   Information Technology · Florida State University
 building:    AI FPL Manager
-learning:    AI engineering · data structures & algorithms
-interests:   machine learning · data engineering · open source
-ask-about:   Python · MERN stack · Docker · SAP
-open-to:     collaborating on AI, data and full-stack projects
+exploring:   world models · agentic architectures · advanced RAG
+             LLM evaluation · LLMOps · computer vision
+interests:   soccer analytics · AI in sports · open source
+open-to:     full-time AI Engineering · AI/ML Engineering
+             Applied AI · AI Research Engineering
 ```
 
 <br />
@@ -113,7 +162,7 @@ open-to:     collaborating on AI, data and full-stack projects
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,sklearn,ts,js,react,nextjs,tailwind,nodejs,express,vite,java,mongodb,sqlite,postgres,mysql,docker,aws,git,github,vscode,html&theme=dark&perline=11" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=py,fastapi,sklearn,ts,js,react,nextjs,tailwind,nodejs,express,java,docker,kubernetes,azure,aws,githubactions,redis,postgres,mongodb,sqlite,git,github&theme=dark&perline=11" alt="Technology icons" />
 
 </div>
 
@@ -124,10 +173,11 @@ open-to:     collaborating on AI, data and full-stack projects
     <td valign="top" width="50%">
       <h3>🤖 AI / Machine learning</h3>
       <ul>
-        <li><b>LLMs</b> &middot; Claude API · Gemini API · AI agents</li>
+        <li><b>LLMs</b> &middot; Claude API · Gemini API · fine-tuning</li>
+        <li><b>Agents</b> &middot; MCP · tool use · orchestration</li>
         <li><b>ML</b> &middot; scikit-learn · NumPy</li>
         <li><b>Optimisation</b> &middot; PuLP · HiGHS</li>
-        <li><b>RAG</b> &middot; web search with Tavily · cited answers</li>
+        <li><b>RAG</b> &middot; embeddings · vector databases · knowledge graphs · Tavily</li>
         <li><b>Evals</b> &middot; backtesting · baseline comparison · data-leak checks</li>
       </ul>
     </td>
@@ -152,11 +202,12 @@ open-to:     collaborating on AI, data and full-stack projects
       </ul>
     </td>
     <td valign="top">
-      <h3>☁️ Data / DevOps / SAP</h3>
+      <h3>☁️ Data / MLOps / SAP</h3>
       <ul>
         <li><b>Databases</b> &middot; PostgreSQL · MySQL · MongoDB · Oracle · SQL Server</li>
-        <li><b>Embedded</b> &middot; DuckDB · SQLite</li>
-        <li><b>DevOps</b> &middot; Docker · AWS · Kubernetes · Jenkins</li>
+        <li><b>Local and cache</b> &middot; DuckDB · SQLite · Redis</li>
+        <li><b>Cloud</b> &middot; Azure · AWS</li>
+        <li><b>MLOps</b> &middot; MLflow · Docker · Kubernetes · GitHub Actions · Jenkins</li>
         <li><b>SAP</b> &middot; ABAP · SAPscript · SmartForms</li>
       </ul>
     </td>
@@ -176,7 +227,7 @@ open-to:     collaborating on AI, data and full-stack projects
 
 ## 🤝 Let's connect
 
-I'm happy to talk about AI applications, full-stack development or data projects.
+I'm open to **full-time roles** in AI Engineering, AI/ML Engineering, Applied AI and AI Research Engineering. I'm also happy to talk about agentic AI, RAG, LLM systems, AI infrastructure or AI in sports.
 
 → **[LinkedIn](https://www.linkedin.com/in/suman-kumar-kalluru/)** &nbsp;·&nbsp; **[Email](mailto:kallurusuman99@gmail.com)**
 
