@@ -128,8 +128,8 @@ research:    AI for scientific data · NHMFL
 education:   Information Technology · Florida State University
 building:    AI FPL Manager
 exploring:   World Models ( Open & Frontier) · Agentic Architectures 
-              Computer Vision · Inference · Soccer Analytics 
-              LLM Evals · LLMOps 
+             Computer Vision · Inference · Soccer Analytics 
+             LLM Evals · LLMOps 
 open-to:     AI/ML Engineering · Data Scientist ( Soccer ) · Soccer Analytics
              Applied AI · AI Research Engineering
 ```
