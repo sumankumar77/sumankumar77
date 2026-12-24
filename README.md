@@ -5,7 +5,7 @@
 
 <!-- TYPING INTRO -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=820&lines=AI+Researcher+and+Applied+AI%2FML+Engineer;Building+AI+FPL+Manager+%E2%80%94+ML+%2B+optimisation;Built+Purplexity+%E2%80%94+AI+search+with+cited+sources;Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+TypeScript" alt="AI Researcher and Applied AI/ML Engineer. Building AI FPL Manager. Built Purplexity." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=820&lines=AI+Researcher+and+Applied+AI%2FML+Engineer;Building+AI+FPL+Manager+%E2%80%94+ML+%2B+optimisation;Built+Purplexity+%E2%80%94+AI+search+with+cited+sources;Python+%C2%B7+TypeScript+%C2%B7+LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+%C2%B7+ML+%C2%B7+Evals" alt="AI Researcher and Applied AI/ML Engineer. Building AI FPL Manager. Built Purplexity." />
 </div>
 
 <br />
