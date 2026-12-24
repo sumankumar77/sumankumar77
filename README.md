@@ -44,7 +44,7 @@ I work on AI systems for **complex scientific and technical data**, making infor
 
 <br />
 
-## ⚽ Soccer analytics
+## ⚽ Soccer Analytics
 
 I'm developing a strong interest in **soccer data science and sports analytics**. I've started exploring how machine learning, computer vision and data-driven match analysis can help us understand player and team performance. **AI FPL Manager**, below, applies machine learning to Premier League data.
 
