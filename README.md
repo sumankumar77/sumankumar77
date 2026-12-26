@@ -197,7 +197,7 @@ open-to:     AI/ML Engineering · Data Scientist ( Soccer ) · Soccer Analytics
 ## 📊 GitHub
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=sumankumar77&v=2&hide_border=true&background=0d1117&stroke=2563EB&ring=60A5FA&fire=2DD4BF&currStreakLabel=60A5FA&currStreakNum=ffffff&dates=cbd5e1&sideNums=ffffff&sideLabels=60A5FA" alt="GitHub streak" height="170" />
+  <img src="https://streak-stats.demolab.com?user=sumankumar77&v=3&hide_border=true&background=0d1117&stroke=2563EB&ring=60A5FA&fire=2DD4BF&currStreakLabel=60A5FA&currStreakNum=ffffff&dates=cbd5e1&sideNums=ffffff&sideLabels=60A5FA" alt="GitHub streak" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumankumar77&layout=compact&hide_border=true&title_color=60A5FA&text_color=cbd5e1&bg_color=0d1117&langs_count=6&exclude_repo=debian-code" alt="Top languages" height="170" />
 </div>
 
