@@ -1,0 +1,64 @@
+name: Update profile cards
+
+# Saves fresh copies of the streak and languages cards to the "output" branch.
+# The README shows those copies. If one card fails, its last good copy stays.
+on:
+  schedule:
+    - cron: "23 * * * *" # every hour, at 23 minutes past
+  workflow_dispatch: # manual runs from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-cards.yml
+      - .github/scripts/languages_card.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CARD_URL: "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&hide_border=true&background=0d1117&stroke=2563EB&ring=60A5FA&fire=2DD4BF&currStreakLabel=60A5FA&currStreakNum=ffffff&dates=cbd5e1&sideNums=ffffff&sideLabels=60A5FA"
+    steps:
+      - name: Get the script and the current cards
+        run: |
+          repo="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone --quiet --depth 1 --branch main "$repo" main
+          git clone --quiet --depth 1 --branch output "$repo" cards
+
+      - name: Update the streak card
+        continue-on-error: true
+        run: |
+          curl --fail --silent --show-error --location \
+            --retry 4 --retry-delay 10 --retry-all-errors --max-time 40 \
+            "${CARD_URL}&t=$(date +%s)" --output streak.svg
+          # Stop here on an error card
+          grep -q "Total Contributions" streak.svg
+          grep -q "</svg>" streak.svg
+          mv streak.svg cards/streak.svg
+
+      - name: Update the languages card
+        continue-on-error: true
+        run: |
+          python3 main/.github/scripts/languages_card.py "$GITHUB_REPOSITORY_OWNER" languages.svg
+          mv languages.svg cards/languages.svg
+
+      - name: Save the cards
+        run: |
+          cd cards
+          git add --all
+          if git diff --cached --quiet; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Replace the last commit, so the branch does not grow every hour
+          git commit --quiet --amend --message "Update profile cards"
+          git push --quiet --force origin output
