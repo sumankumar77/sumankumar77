@@ -215,7 +215,13 @@ I'm always happy to talk about agentic AI, RAG architectures, LLM systems, AI in
 
 ## ⚡ Off the keyboard
 
-> Huge fan of Naruto and One Piece.
+> 🏏 I play cricket and badminton 🏸
+>
+> ⚽ I love watching soccer and F1 racing 🏎️
+>
+> 🍥 Huge fan of Naruto and One Piece 🏴‍☠️
+>
+> 💙❤️ **Visca Barça, Visca Catalunya!**
 
 <!-- FOOTER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F766E&height=120&section=footer" alt="" width="100%" />
